@@ -23,16 +23,16 @@ namespace ods::core {
 		const char   *exe_sha256;      ///< 実行ファイルの SHA-256（起動前の検証に使う）
 	};
 
-	// cloudflared 2026.10.7（2026-10-30 公開）。SHA-256 はリリースノートの記載と GitHub API の digest で照合済み。
+	// cloudflared 2026.12.2（2026-12-17 公開）。SHA-256 はリリースノートの記載と GitHub API の digest で照合済み。
 	inline constexpr ApprovedBinary kApprovedCloudflared = {
 		"cloudflared",
-		"2026.10.7",
-		"https://github.com/cloudflare/cloudflared/releases/download/2026.10.7/cloudflared-windows-amd64.exe",
-		55390512,
-		"2493dbc168923bb3e59e5e7716f71deced92992eea9acd6e9d74f84ac7751343",
+		"2026.12.2",
+		"https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-windows-amd64.exe",
+		56006800,
+		"6957105acaf646bd45a85f651057bde93738a7124dc41d6324f8abfe530a7264",
 		nullptr,
-		55390512,
-		"2493dbc168923bb3e59e5e7716f71deced92992eea9acd6e9d74f84ac7751343",
+		56006800,
+		"6957105acaf646bd45a85f651057bde93738a7124dc41d6324f8abfe530a7264",
 	};
 
 	// FFmpeg 9.0 系 LGPL 静的ビルド（BtbN autobuild-2026-10-31-12-59）。月末ビルドは約 2 年保持される。
